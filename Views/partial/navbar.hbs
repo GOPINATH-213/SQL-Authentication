@@ -1,0 +1,13 @@
+<nav>
+      <div class="logo">Tutor Joes</div>
+      <div class="menu">
+        {{#if user}}
+        <a href="/Home">Home</a>
+        <a href="/Profile">Profile</a>
+        <a href="/Auth/Logout">Logout</a>
+        {{else}}
+        <a href="/Register">Register</a>
+        <a href="/">Login</a>
+        {{/if}}
+      </div>
+    </nav>
